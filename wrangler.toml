@@ -13,4 +13,4 @@ pages_build_output_dir = "cbt-db"
 [[d1_databases]]
 binding = "DB"
 database_name = "cbt-db"
-database_id = "bf5c59ca-ec32-4245-b5b3-df47b3633737"
+database_id = "1800766e-7985-4afb-a96f-62bf98b680d6"
